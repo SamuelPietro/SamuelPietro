@@ -3,9 +3,9 @@
 # Samuel Pietro — Tech Lead & Dev Full Stack Sênior
 #### (ou Samuel Barbosa em alguns lugares).
 
-Desenvolvedor com **10 anos de experiência** construindo sistemas que escalam, de startups a plataformas com **600 mil usuários/mês**.
+Desenvolvedor com **11 anos de experiência** construindo sistemas que escalam, de startups a plataformas com **+600 mil usuários/mês**.
 
-Especialista em **PHP/Laravel**, **Flutter** e **Node.js**, com atuação em fintech, saúde pública e educação.
+**PHP/Laravel**, **Flutter** e **Node.js**, com atuação em fintech, saúde pública e educação.
 
 ---
 
